@@ -1,0 +1,2 @@
+"modelo","tn","fp","fn","tp","acuracia","precisao","revocacao","f1_score","auc_roc","arquivo_roc","tempo_segundos"
+"R - Redes Neurais",5568,273,1098,561,0.8172,0.672661870503597,0.338155515370705,0.450060168471721,0.765569849350154,"04_Resultados/R/04_redes_neurais/roc.png",20.34

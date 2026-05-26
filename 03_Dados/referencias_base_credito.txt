@@ -1,0 +1,19 @@
+Referencias da base usada no trabalho
+
+Base: Default of Credit Card Clients.
+Fonte indicada no material do professor: UCI Machine Learning Repository.
+Pagina oficial: https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
+DOI: https://doi.org/10.24432/C55S3H
+Citacao UCI: Yeh, I. (2009). Default of Credit Card Clients [Dataset]. UCI Machine Learning Repository.
+
+Caracteristicas relevantes para o trabalho:
+- 30.000 registros;
+- 23 atributos explicativos;
+- tarefa de classificacao;
+- area de negocio/credito;
+- alvo binario: inadimplente no proximo mes, com 1 = sim e 0 = nao na base original.
+- nao existe coluna de renda/salario da pessoa; a base usa limite de credito, dados demograficos e historico de faturas/pagamentos.
+
+Problema definido:
+Prever se um cliente de cartao de credito ficara inadimplente no proximo mes.
+Variavel alvo padronizada neste projeto: inadimplente, com classes sim e nao.

@@ -1,0 +1,2 @@
+"modelo","tn","fp","fn","tp","acuracia","precisao","revocacao","f1_score","auc_roc","arquivo_roc","tempo_segundos"
+"R - Random Forest",5553,288,1093,566,0.815866666666667,0.662763466042155,0.341169379144063,0.450457620374055,0.768658221243503,"04_Resultados/R/03_random_forest/roc.png",17.19

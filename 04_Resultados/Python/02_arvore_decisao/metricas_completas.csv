@@ -1,0 +1,2 @@
+modelo,tn,fp,fn,tp,acuracia,precisao,revocacao,f1_score,auc_roc,arquivo_roc,tempo_segundos
+Python - Arvore de Decisao,5019,822,1030,629,0.7530666666666667,0.4334941419710544,0.3791440626883665,0.4045016077170418,0.6691081491553493,04_Resultados\Python\02_arvore_decisao\roc.png,0.9867649999214336

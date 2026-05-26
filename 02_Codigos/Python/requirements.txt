@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+notebook
+jupyterlab
+ipykernel
+jupyter_client
+nbformat
+nbclient
+nbconvert

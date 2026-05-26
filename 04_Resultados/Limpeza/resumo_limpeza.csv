@@ -1,0 +1,15 @@
+etapa,quantidade
+Linhas na base original,30000
+Colunas na base original,25
+Coluna alvo,inadimplente
+Coluna removida da base limpa,id
+Coluna removida dos atributos,id
+"Escolaridade fora de 1, 2, 3 ou 4 agrupada como 4",345
+"Estado civil fora de 1, 2 ou 3 agrupado como 3",54
+Sexo fora de 1 ou 2 tratado como ausente,0
+Idade menor ou igual a zero tratada como ausente,0
+Limite de credito menor ou igual a zero tratado como ausente,0
+Atributos usados depois de remover ID/alvo,23
+Registros no treino,22500
+Registros no teste,7500
+Classes do alvo,"nao, sim"

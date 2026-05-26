@@ -1,0 +1,2 @@
+"modelo","tn","fp","fn","tp","acuracia","precisao","revocacao","f1_score","auc_roc","arquivo_roc","tempo_segundos"
+"R - Arvore de Decisao",5609,232,1117,542,0.820133333333333,0.700258397932817,0.326702833031947,0.445540484997945,0.643491803436022,"04_Resultados/R/02_arvore_decisao/roc.png",2.41

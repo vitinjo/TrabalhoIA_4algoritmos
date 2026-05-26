@@ -1,0 +1,2 @@
+modelo,tn,fp,fn,tp,acuracia,precisao,revocacao,f1_score,auc_roc,arquivo_roc,tempo_segundos
+Python - Redes Neurais,5516,325,1035,624,0.8186666666666667,0.6575342465753424,0.376130198915009,0.4785276073619632,0.7743713016186735,04_Resultados\Python\04_redes_neurais\roc.png,8.480363699956797
